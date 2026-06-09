@@ -1,0 +1,1 @@
+[REPORT #1] | 2026-06-09 16:05 | Student: Ravi | Scope: testphp.vulnweb.com | Tools: nmap, subfinder | Finding: MySQL 5.0 exposed on port 3306 | Impact: Database could be accessed without authentication
